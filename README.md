@@ -7,6 +7,11 @@
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![C99](https://img.shields.io/badge/C-C99-blue.svg)](kernel)
 
+<p align="center">
+  <img src="docs/images/cue-pico-board.jpg" alt="Raspberry Pi Pico W on a WuKong 2040 carrier with an 18650 cell, held to a LEGO plate with a rubber band" width="560"><br>
+  <sub>The MCU actuator target: <a href="mcu/pico-cue">pico-cue</a> on a Raspberry Pi Pico W and WuKong 2040 carrier (buzzer, LEDs, buttons, 18650 cell).</sub>
+</p>
+
 A deterministic decision kernel with a field-enforced equivalence contract:
 the same C file runs live on a phone, as an MCU actuator, and in offline
 replay, and all three must agree, bit for bit, on every decision. On the
